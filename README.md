@@ -240,7 +240,7 @@ Whether you are launching a startup, growing an existing business, or looking to
 
 📸 Instagram: https://www.instagram.com/byte_masters_official
 
-💻 GitHub: https://github.com/Byte-Masters
+💻 GitHub: [https://github.com/Byte-Masters](https://github.com/bytemasters189)
 
 ---
 
